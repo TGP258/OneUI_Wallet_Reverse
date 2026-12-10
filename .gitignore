@@ -1,0 +1,16 @@
+# Analysis artefacts
+*.dex
+*.apk
+*.jar
+*.dump.txt
+*.bin
+*.xml.bak
+
+# Local device dumps and screenshots
+shots/
+seagent/
+
+# Python
+__pycache__/
+*.pyc
+split_docs.py
