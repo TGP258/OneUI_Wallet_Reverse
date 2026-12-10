@@ -9,6 +9,7 @@
 ![fw](https://img.shields.io/badge/Pay%20Framework-16.5.79-1428A0)
 ![platform](https://img.shields.io/badge/One%20UI-8-1428A0)
 ![docs](https://img.shields.io/badge/docs-7%20chapters-4C8C2B)
+![license](https://img.shields.io/badge/license-MIT-green)
 
 ## 一句话结论
 
@@ -107,4 +108,4 @@ python tools/dexlocate.py
 
 ## 许可
 
-GPL-3.0，见 [LICENSE](LICENSE)。
+MIT License，见 [LICENSE](LICENSE)。
